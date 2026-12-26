@@ -162,10 +162,11 @@ const FLAG_X = 246, CASTLE_X = 252;
   stat(68, 8, 1);
   enemy(71);
   row(74, 80, 11);
-  info(77, 7, "eatme");
+  info(77, 7, "virtusa");
   hole(83, 85);
   coinRow(82, 86, 9);
-  enemy(90);
+  info(88, 9, "dinetap");
+  enemy(91);
 
   section(94, 3, "itgc");
   hint(96, 7, isTouch ? "Stand on a pipe and tap ▼" : "Stand on a pipe and press ↓");
@@ -887,7 +888,7 @@ function drawOverlayText(night) {
     mctx.fillStyle = "#fff"; mctx.fillText("ROHITHRAJ", sx, sy); mctx.fillText("BASKARAN", sx, sy + 14 * u);
     mctx.font = `700 ${Math.max(11, Math.round(5.2 * u))}px ${FONT}`;
     mctx.fillStyle = "rgba(29,29,31,0.75)";
-    mctx.fillText("Software engineer · AI · Full-stack · GRC · Toronto", sx, sy + 28 * u);
+    mctx.fillText("Security · Cloud · Data · GRC · Toronto", sx, sy + 28 * u);
   }
   // World headings
   for (const s of sections) {
@@ -984,7 +985,7 @@ $("modal").addEventListener("click", (e) => {
   }
 });
 
-const LEVEL_ORDER = ["about", "plutus", "eatme", "itgc", "rag", "autofill", "finbud", "archive", "skills", "writing", "contact"];
+const LEVEL_ORDER = ["about", "plutus", "virtusa", "dinetap", "itgc", "rag", "autofill", "finbud", "archive", "skills", "writing", "contact"];
 function renderLevels() {
   const list = $("levels-list");
   list.innerHTML = "";

@@ -1,48 +1,53 @@
-# Rohithraj Baskaran — Portfolio
+# Rohithraj Baskaran, SOC analyst portfolio
 
-Personal portfolio and blog. Plain HTML, CSS, and JavaScript: no build step, no dependencies.
+Live at https://rohithrajbaskaran.github.io/portfolio/
 
-## Structure
+The page is one 12-hour night shift. It starts at 19:00, the clock moves as you scroll, and it ends at sunrise.
+
+| Time | Section | What you can do |
+|---|---|---|
+| 19:00 | Start | Close the alert about yourself |
+| 20:00 | About me | Flip the ID badge for a 20-second summary |
+| 21:30 | Experience | Open each job and result, laid out as a process tree |
+| 23:00 | Skills | Pick a skill to see where it was used |
+| 01:00 | Projects | Move through each case from first clue to lesson |
+| 03:00 | Alert game | Judge six alerts, with or without a timer |
+| 05:00 | Blog | Filter and read posts |
+| 07:00 | Contact | Fill in a ticket that opens in your email app |
+
+Press `/` anywhere for the command bar.
+
+## Edit the content
+
+Everything the page says is in one block near the top of `index.html`, marked **EDIT YOUR CONTENT HERE**. Change the words between the quote marks and save.
+
+Search for `[PLACEHOLDER` to find what still needs filling in.
+
+- **Résumé:** replace `assets/Rohithraj_Baskaran_Resume.pdf` and keep the file name.
+- **Add a job, project or post:** copy an existing one in the block and change it. Give it a new `id`.
+- **Add a blog post:** put its text in `body`. Until then, set `status` (for example "Being written") and leave `body` empty.
+- **Contact form:** it opens the visitor's email app. To receive messages directly, make a form with a service such as Formspree and paste its address into `formEndpoint`.
+
+## Files
 
 ```
-index.html                                  Home: hero, impact, about, experience, work, projects, writing, skills, contact
-blog/index.html                             Writing index
-blog/grc-beyond-checkbox-compliance.html    Blog post
-css/styles.css                              All styles (light + dark themes)
-js/main.js                                  Interactions (reveal, counters, ⌘K palette, theme, filters)
-assets/                                     Résumé PDF and favicon
+index.html    The whole site: content, styles, fonts and code
+assets/       Résumé, link-preview image, icon for the games
+blog/         Forwards old blog links to the new page
+drive/        Earlier 3D driving version of the portfolio
+quest/        Earlier platform-game version
 ```
 
-## Drive mode (`drive/`)
+## Run it locally
 
-An interactive 3D version of the portfolio: drive a car around an island where every landmark is a section (experience, projects, writing, skills, contact). Built with Three.js (loaded from a CDN), still no build step.
-
-- **Controls:** WASD / arrow keys, Space to drift, Shift to boost, M for the map, N for day/night, R to respawn. Phones get a joystick and boost button.
-- **Extras:** collectible impact stats on the ring road, a wall of skill crates to smash, achievements, minimap, optional engine sound.
-- **Deep links:** `drive/#itgc`, `drive/#plutus`, `drive/#contact`, etc. open the game parked at that landmark.
-- **Content** lives in `drive/content.js`; the world and game logic are in `drive/game.js`.
-
-## Quest mode (`quest/`)
-
-A side-scrolling platformer version. Pick one of four original characters (Bo, Kai, Zap, Princess Blossom), each with their own ability, then hit **?** blocks and dive down pipes to open each section. Stomp bugs, break skill bricks, collect the impact-stat stars, and reach the flag to finish at the castle. All art is drawn in code; content is shared with `drive/content.js`.
-
-- **Controls:** ← → move, Space jump, ↓ enter pipes, Shift ability, L level select. Phones get an on-screen pad.
-- **Deep links:** `quest/#itgc`, `quest/#skills`, `quest/#contact`, etc. warp straight to a section.
-
-## Run locally
+Double-click `index.html`. The two games need a local server instead:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+## Privacy
 
-## Deploy (GitHub Pages)
+`index.html` sets no cookies, has no trackers and loads nothing from other sites. (The two older games load fonts and a 3D library from public CDNs.) The visitor alert is read in the browser and never stored or sent. All sample logs and alerts are simulated and use reserved documentation addresses.
 
-Push to `main`, then in the repo go to **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, `main`, `/ (root)`. The site will be live at `https://rohithrajbaskaran.github.io/portfolio/`.
-
-## Adding a blog post
-
-1. Copy `blog/grc-beyond-checkbox-compliance.html` to a new file and replace the article content.
-2. Add a card for it in `blog/index.html` and in the Writing section of `index.html`.
-3. Add it to the `commands` list in `js/main.js` so it shows up in the ⌘K palette.
+Fonts: Schibsted Grotesk and Martian Mono, both under the SIL Open Font License.

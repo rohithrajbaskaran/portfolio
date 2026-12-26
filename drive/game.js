@@ -184,9 +184,9 @@ function buildGroundText() {
     g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle";
     fitFont(g, "ROHITHRAJ BASKARAN", 800, 210, w - 80);
     g.fillText("ROHITHRAJ BASKARAN", w / 2, 250);
-    fitFont(g, "SOFTWARE ENGINEER  ·  AI  ·  FULL-STACK  ·  GRC", 600, 74, w - 200);
+    fitFont(g, "SECURITY  ·  CLOUD  ·  DATA  ·  GRC", 600, 74, w - 200);
     g.globalAlpha = 0.7;
-    g.fillText("SOFTWARE ENGINEER  ·  AI  ·  FULL-STACK  ·  GRC", w / 2, 470);
+    g.fillText("SECURITY  ·  CLOUD  ·  DATA  ·  GRC", w / 2, 470);
   });
   themed.nameMat = new THREE.MeshBasicMaterial({ map: nameTex, transparent: true, color: DAY.text, depthWrite: false });
   add(world, flat(new THREE.PlaneGeometry(40, 13.3)), themed.nameMat, 0, 0.06, -6, { cast: false, receive: false });
@@ -346,7 +346,7 @@ const B = {
       ["#ff5f57", "#febc2e", "#28c840"].forEach((col, i) => { x.fillStyle = col; x.beginPath(); x.arc(34 + i * 30, 29, 9, 0, TAU); x.fill(); });
       x.fillStyle = "#fff"; roundRect(x, 150, 14, 560, 30, 15); x.fill();
       x.fillStyle = "#8e8e93"; x.font = `500 18px ${FONT}`; x.fillText("careers.example.com/apply", 172, 35);
-      const rows = [["Full name", "Rohithraj Baskaran"], ["Most recent employer", "Plutus Consultancy"], ["Job title", "Software Engineer"], ["Location", "Toronto, ON"]];
+      const rows = [["Full name", "Rohithraj Baskaran"], ["Most recent employer", "Plutus Consultancy"], ["Job title", "Data Analyst Intern"], ["Location", "Toronto, ON"]];
       rows.forEach(([lbl, val], i) => {
         const y = 100 + i * 108;
         x.fillStyle = "#6e6e73"; x.font = `600 20px ${FONT}`; x.fillText(lbl, 60, y);

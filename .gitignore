@@ -1,2 +1,8 @@
-.claude/
 .DS_Store
+.claude/
+
+# Never commit secrets
+.env
+.env.*
+*.pem
+*.key

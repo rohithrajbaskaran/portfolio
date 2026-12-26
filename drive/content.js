@@ -17,15 +17,16 @@ export const ZONES = [
     html: `
       <p class="p-kicker">About</p>
       <h2>Engineer by training.<br><span class="dim">Risk-minded by choice.</span></h2>
-      <p class="p-lead">I'm a Toronto-based software engineer who builds AI-powered systems, full-stack apps, and tools for governance, risk, and compliance.</p>
-      <p>I've worked across the whole lifecycle: requirements, backend, frontend, testing, deployment, and monitoring. Lately I've been aiming that at GRC by automating IT general controls testing, and writing about why compliance should be the floor, not the ceiling.</p>
+      <p class="p-lead">I'm a computer science graduate in Toronto with CompTIA Security+, looking for a SOC analyst role.</p>
+      <p>My work so far has been in consulting, data, and software. Lately I've been aiming that at security: analyzing logs, automating IT controls testing, and writing about what I find.</p>
       <div class="p-grid">
         <div class="p-card"><b>B.Sc. Computer Science</b><span>Toronto Metropolitan University · 2023–2025</span></div>
-        <div class="p-card"><b>AWS Certified Cloud Practitioner</b><span>Earned May 2025</span></div>
+        <div class="p-card"><b>CompTIA Security+</b><span>2026</span></div>
+        <div class="p-card"><b>AWS Certified Cloud Practitioner</b><span>2025</span></div>
       </div>
       <h3>How I work</h3>
       <ul>
-        <li><b>Measure the outcome, not the output.</b> "Incident search 20% faster" beats "shipped a search feature".</li>
+        <li><b>Measure the outcome, not the output.</b> "Reports in 3 hours instead of 2 days" beats "wrote a script".</li>
         <li><b>Trust, but verify, then automate.</b> From 92% test coverage to audit trails on AI findings.</li>
         <li><b>Keep humans in the loop.</b> AI should speed up judgment, not replace it.</li>
       </ul>
@@ -36,41 +37,60 @@ export const ZONES = [
   {
     id: "plutus",
     title: "Plutus Consultancy",
-    sub: "Software Engineer · 2025",
+    sub: "Data Analyst Intern · 2025",
     color: "#5e5ce6",
     building: "tower",
     html: `
       <p class="p-kicker">Experience · Sep 2025 – Dec 2025</p>
-      <h2>Software Engineer <span class="dim">(Application Engineer)</span></h2>
-      <p class="p-lead">Plutus Consultancy · Toronto, ON</p>
-      <div class="p-stats"><div><b>20%+</b><span>faster incident search</span></div><div><b>60%</b><span>less manual processing</span></div><div><b>3+</b><span>teams collaborated with</span></div></div>
+      <h2>Data Analyst Intern</h2>
+      <p class="p-lead">Plutus Consultancy</p>
+      <div class="p-stats"><div><b>150K+</b><span>sales records analyzed</span></div><div><b>3 hours</b><span>per report, down from 2 days</span></div><div><b>4</b><span>Power BI dashboards</span></div></div>
       <ul>
-        <li>Designed and shipped an <b>AI-powered semantic search platform</b> in Python and Flask, with REST endpoints and vector similarity search over PostgreSQL/pgvector.</li>
-        <li>Built backend services and React components across the full SDLC with 3+ cross-functional teams in Agile/Scrum.</li>
-        <li>Automated data ingestion and ETL workflows in Python, improving data integrity across services.</li>
-        <li>Deployed and ran cloud-hosted apps on Linux, owning configuration, releases, troubleshooting, and monitoring.</li>
+        <li>Wrote SQL queries to clean and analyze <b>150K+ sales records</b> and troubleshoot data quality issues.</li>
+        <li>Built Python (Pandas) and SQL scripts to automate data extraction, validation, and reporting.</li>
+        <li>Developed dashboards for revenue, margin, and retention, saving 6 hours of manual reporting a week.</li>
       </ul>
-      ${chips(["Python", "Flask", "PostgreSQL", "pgvector", "React", "REST APIs", "Linux", "Git"])}
+      ${chips(["SQL", "Python", "Pandas", "Excel (Power Query)", "Power BI"])}
     `,
   },
   {
-    id: "eatme",
-    title: "EatMe Global",
-    sub: "QE Intern · 2019",
+    id: "virtusa",
+    title: "Virtusa",
+    sub: "Associate Consultant Intern · 2025",
+    color: "#00a7a0",
+    building: "tower",
+    html: `
+      <p class="p-kicker">Experience · Jul 2025 – Sep 2025</p>
+      <h2>Associate Consultant Intern</h2>
+      <p class="p-lead">Virtusa</p>
+      <div class="p-stats"><div><b>1,000+</b><span>data mismatches caught</span></div><div><b>10 days</b><span>of manual checks saved</span></div><div><b>30 of 85</b><span>Jira stories written</span></div></div>
+      <ul>
+        <li>Built a <b>Python/SQL data validation tool</b> that reconciled source and target systems during integration testing.</li>
+        <li>Supported a loan-servicing implementation at a Canadian bank, co-facilitating 8 requirements sessions.</li>
+        <li>Turned 20+ current-state processes into future-state BPMN workflows.</li>
+        <li>Assessed 3 legacy applications for cloud readiness and presented a phased AWS migration roadmap, earning a <b>Spot Award</b>.</li>
+      </ul>
+      ${chips(["Pega", "Python", "SQL", "Jira", "BPMN", "AWS"])}
+    `,
+  },
+  {
+    id: "dinetap",
+    title: "Dinetap",
+    sub: "Software Engineering Intern · 2024",
     color: "#ff9f0a",
     building: "shop",
     html: `
-      <p class="p-kicker">Experience · Jun 2019 – Sep 2019</p>
-      <h2>Software Engineering Intern, <span class="dim">Quality Engineering</span></h2>
-      <p class="p-lead">EatMe Global</p>
-      <div class="p-stats"><div><b>92%</b><span>code coverage</span></div><div><b>25%</b><span>fewer post-release defects</span></div></div>
+      <p class="p-kicker">Experience · Jun 2024 – Sep 2024</p>
+      <h2>Software Engineering Intern</h2>
+      <p class="p-lead">Dinetap</p>
+      <div class="p-stats"><div><b>92%</b><span>code coverage</span></div><div><b>25%</b><span>fewer post-release defects</span></div><div><b>5+</b><span>features shipped</span></div></div>
       <ul>
-        <li>Wrote automated regression and integration suites in JavaScript and Java (Cypress, JUnit, Enzyme) for a React, Node.js, GraphQL, and PostgreSQL app.</li>
-        <li>Turned functional requirements into specs and test scenarios across functional, integration, and UAT testing.</li>
-        <li>Debugged and validated Redis caching, JWT authentication, and REST/GraphQL integrations.</li>
-        <li>Triaged and root-caused defects with engineering leads using Git-based workflows.</li>
+        <li>Debugged and validated Redis caching, JWT authentication, and REST/GraphQL API integrations.</li>
+        <li>Performed <b>root cause analysis</b> on defects with engineering leads.</li>
+        <li>Wrote unit, integration, and regression test suites (JUnit, Cypress, Enzyme) running in GitHub Actions.</li>
+        <li>Developed and shipped REST/GraphQL endpoints and React components in an Agile team.</li>
       </ul>
-      ${chips(["JavaScript", "Java", "Cypress", "JUnit", "Enzyme", "GraphQL", "Redis", "JWT"])}
+      ${chips(["Java", "JavaScript", "JUnit", "Cypress", "Enzyme", "React", "Node.js", "GraphQL", "PostgreSQL", "Redis"])}
     `,
   },
   {
@@ -157,7 +177,7 @@ export const ZONES = [
         <li>Authentication, responsive design, deployed on Vercel.</li>
       </ul>
       ${chips(["React", "Node.js", "Express", "MySQL", "Vercel"])}
-      ${links([["Live demo", "https://fin-bud-eight.vercel.app/signin", true], ["View on GitHub", gh("FinBud")]])}
+      ${links([["Live demo", "https://fin-bud-eight.vercel.app/signin", true]])}
     `,
   },
   {
@@ -172,9 +192,6 @@ export const ZONES = [
       <div class="repos">
         <a href="${gh("logAnalyzer")}" target="_blank" rel="noopener"><b>logAnalyzer</b><span>Pure-Bash Apache/Nginx log analyzer: top IPs, status codes, 404s, hourly traffic, ASCII charts.</span><em>Shell</em></a>
         <a href="https://rohithrajbaskaran.github.io/clusterAnalysis/" target="_blank" rel="noopener"><b>clusterAnalysis</b><span>E-commerce segmentation with K-Means and elbow optimization, written up as an executive report.</span><em>Python · Report</em></a>
-        <a href="https://rohithrajbaskaran.github.io/supabase_case_analysis/" target="_blank" rel="noopener"><b>Supabase case analysis</b><span>A warehouse-centric customer data architecture for product-led growth, with a PQL framework.</span><em>GTM engineering</em></a>
-        <a href="https://rohithrajbaskaran.github.io/QA_portfolio/" target="_blank" rel="noopener"><b>QA portfolio</b><span>My quality engineering and test automation work.</span><em>Site</em></a>
-        <a href="https://rohithrajbaskaran.github.io/taprobane/" target="_blank" rel="noopener"><b>Taprobane</b><span>No-build marketing site for a Colombo hardware supplier, with quote form and logo set.</span><em>HTML · CSS · JS</em></a>
       </div>
       ${links([["All repositories", "https://github.com/rohithrajbaskaran?tab=repositories", true]])}
     `,
@@ -225,21 +242,21 @@ export const ZONES = [
     html: `
       <p class="p-kicker">Contact</p>
       <h2>Let's build something <span class="grad">smart and secure.</span></h2>
-      <p class="p-lead">I'm open to software engineering, application engineering, and security/GRC engineering roles. Email is the fastest way to reach me.</p>
+      <p class="p-lead">I'm looking for a SOC analyst role. Email is the fastest way to reach me.</p>
       <div class="contact">
-        <div><span>Email</span><b>baskaranrohithraj@gmail.com</b><button type="button" data-copy="baskaranrohithraj@gmail.com">Copy</button></div>
+        <a href="../index.html#contact"><span>Email</span><b>On the main site</b></a>
         <a href="https://www.linkedin.com/in/rohithraj-baskaran-89029820b/" target="_blank" rel="noopener"><span>LinkedIn</span><b>rohithraj-baskaran</b></a>
         <a href="https://github.com/rohithrajbaskaran" target="_blank" rel="noopener"><span>GitHub</span><b>rohithrajbaskaran</b></a>
       </div>
-      ${links([["Email me", "mailto:baskaranrohithraj@gmail.com", true], ["Download résumé", "../assets/Rohithraj_Baskaran_Resume.pdf"]])}
+      ${links([["Email me", "../index.html#contact", true], ["Download résumé", "../assets/Rohithraj_Baskaran_Resume.pdf"]])}
     `,
   },
 ];
 
 // Impact numbers are collectibles scattered on the ring road.
 export const TOKENS = [
-  { value: "20%+", label: "faster incident search", color: "#0a84ff" },
-  { value: "60%", label: "less manual ETL effort", color: "#bf5af2" },
+  { value: "1,000+", label: "data mismatches caught", color: "#0a84ff" },
+  { value: "150K+", label: "sales records analyzed", color: "#bf5af2" },
   { value: "92%", label: "test coverage", color: "#30d158" },
   { value: "25%", label: "fewer post-release defects", color: "#ff9f0a" },
 ];
