@@ -6,13 +6,13 @@
 
 <!-- Browser tab title and link-sharing text. If the site moves, change the address in the lines that start with https://rohithrajbaskaran.github.io -->
 <title>Rohithraj Baskaran | SOC analyst portfolio</title>
-<meta name="description" content="Rohithraj Baskaran is an entry-level SOC analyst in Toronto with CompTIA Security+. Projects, experience, skills and writing, told as one night shift.">
+<meta name="description" content="Rohithraj Baskaran is an entry-level SOC analyst in Toronto with CompTIA Security+. See my projects, experience, skills and blog.">
 <meta name="author" content="Rohithraj Baskaran">
 <link rel="canonical" href="https://rohithrajbaskaran.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rohithrajbaskaran.github.io/portfolio/">
 <meta property="og:title" content="Rohithraj Baskaran | SOC analyst portfolio">
-<meta property="og:description" content="Projects, experience, skills and writing, told as one night shift. It starts at 19:00 and ends at sunrise.">
+<meta property="og:description" content="See my projects, experience, skills and blog.">
 <meta property="og:image" content="https://rohithrajbaskaran.github.io/portfolio/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@ window.SITE = {
   /* ---------- You ---------- */
   name: ["Rohithraj", "Baskaran"],
   title: "Entry-level SOC Analyst",
-  titleNote: "SOC is short for security operations center: the team that spots attacks and stops them. This page is one of its night shifts. Scroll, and the clock moves toward sunrise.",
+  titleNote: "SOC is short for security operations center: the team that spots cyber attacks and stops them. As you scroll, the page moves from evening to sunrise.",
   pitch: "I find what doesn’t add up in logs, accounts and data, then explain it in plain English.",
   location: "Toronto, ON",
   workPreference: "Remote, hybrid or on-site",
@@ -50,7 +50,7 @@ window.SITE = {
   ],
   summary: [
     "I studied computer science, then interned in software, consulting and data. The jobs were different, but the useful part was always the same: notice what doesn’t match, find out why, and write it up so people can act on it.",
-    "Security is that, full time. I passed Security+ in 2026, and I’m looking for a Tier 1 SOC role, the seat where alerts get their first look.",
+    "Security is that, full time. I passed Security+ in 2026, and I’m looking for a Tier 1 SOC role, which means checking security alerts first.",
   ],
   email: "rohithrajbaskaran6@gmail.com",
   linkedin: "https://www.linkedin.com/in/rohithraj-baskaran-89029820b/",
@@ -61,18 +61,18 @@ window.SITE = {
   visitor: [
     {
       label: "Recruiter",
-      verdict: "Friendly. Possibly carrying a job description.",
-      next: [["See my experience", "#experience"], ["View résumé", "resume"]],
+      verdict: "Thanks for stopping by. My experience and resume are the best place to start.",
+      next: [["See my experience", "#experience"], ["View resume", "resume"]],
     },
     {
       label: "Security person",
-      verdict: "One of us. Will open the browser console within a minute.",
-      next: [["Open the case files", "#projects"], ["Try the alert game", "#storm"]],
+      verdict: "Nice to meet you. You may like my projects and the alert game.",
+      next: [["See my projects", "#projects"], ["Try the alert game", "#storm"]],
     },
     {
       label: "Just curious",
-      verdict: "Harmless. Curiosity is how most good investigations start.",
-      next: [["Get the 20-second version", "summary"], ["Read the blog", "#blog"]],
+      verdict: "Welcome. Have a look around.",
+      next: [["Read a short summary about me", "summary"], ["Read the blog", "#blog"]],
     },
   ],
 
@@ -121,10 +121,10 @@ window.SITE = {
           tools: "SQL",
         },
         {
-          title: "Four dashboards, six hours back every week",
+          title: "Four dashboards that save 6 hours a week",
           context: "Revenue, margin and retention were being reported by hand.",
           action: "I built 4 Power BI dashboards to track them.",
-          outcome: "6 hours of manual reporting a week, gone.",
+          outcome: "Saved 6 hours of manual reporting a week.",
           tools: "Power BI, Excel (Power Query)",
         },
       ],
@@ -136,10 +136,10 @@ window.SITE = {
       dates: "Jul to Sep 2025",
       results: [
         {
-          title: "1,000+ data mismatches caught",
+          title: "1,000+ data errors found",
           context: "A Canadian bank was putting in a new loan system, and its data had to match the source systems.",
           action: "I built a Python and SQL tool that compared source and target during integration testing.",
-          outcome: "It caught 1,000+ mismatches and saved 10 days of manual checks.",
+          outcome: "It found 1,000+ mismatches and saved 10 days of manual checks.",
           tools: "Python, SQL",
         },
         {
@@ -226,7 +226,7 @@ window.SITE = {
     },
     {
       column: "Respond",
-      plain: "Deal with it",
+      plain: "Fix the problem",
       items: [
         { name: "Sign-in troubleshooting", level: "work", proof: "I debugged JWT authentication. JWTs are the digital passes that keep you signed in.", link: "role:dinetap" },
         { name: "Solving problems live", level: "work", proof: "I resolve account, return and billing issues for 200+ members a shift.", link: "role:costco" },
@@ -237,7 +237,7 @@ window.SITE = {
     },
     {
       column: "Automate",
-      plain: "Stop doing it by hand",
+      plain: "Save time with scripts",
       items: [
         { name: "Report automation", level: "work", proof: "I cut a 2-day reporting job to 3 hours with Python and SQL.", link: "role:plutus" },
         { name: "CI/CD", level: "work", proof: "My tests ran automatically in a GitHub Actions pipeline. CI/CD means every code change is tested and released by machine.", link: "role:dinetap" },
@@ -377,7 +377,7 @@ window.SITE = {
       title: "4,000 connection attempts in ten minutes",
       facts: ["All from 203.0.113.50, an address outside the company.", "The firewall blocked every one.", "Nothing inside replied."],
       answer: "close",
-      reason: "Noisy, but it’s someone rattling a locked door. Nothing got in.",
+      reason: "The firewall blocked everything, so nothing got in.",
     },
     {
       severity: "Medium",
@@ -398,7 +398,7 @@ window.SITE = {
       title: "212 failed sign-ins in five minutes",
       facts: ["40 different accounts were tried, all from 203.0.113.77.", "One of them worked: m.ortiz, who has no second sign-in step.", "m.ortiz then opened the payroll folder."],
       answer: "escalate",
-      reason: "One guess landed and payroll is open. That’s a break-in, whatever the severity label says.",
+      reason: "The attacker guessed one password and opened the payroll folder. That is a real break-in.",
     },
   ],
 
@@ -1069,7 +1069,7 @@ fieldset.field { padding: 0 0 14px; border-bottom: 1px solid var(--line-strong);
 .handoff .text-btn { text-decoration-color: var(--ink); margin-top: 6px; }
 
 .closing { padding-block: clamp(110px, 20vh, 220px) 40px; }
-.closing-line { font-size: clamp(2.375rem, 12.2vw, 9rem); font-weight: 800; line-height: .92; letter-spacing: -.055em; }
+.closing-line { font-size: clamp(2.375rem, 12.2vw, 9rem); font-weight: 800; line-height: 1.02; letter-spacing: -.055em; }
 .closing-line span { display: block; }
 .closing-small { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line-strong); font-size: .9375rem; color: var(--soft); }
 @media (max-width: 900px) { .contact-in { grid-template-columns: minmax(0, 1fr); } }
@@ -1211,7 +1211,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <a class="bar-clock" href="#start"><span id="clock">19:00</span><span class="sr"> on the shift clock, back to the start</span></a>
   <p class="bar-now" id="now" aria-hidden="true">Start</p>
   <nav class="stops" id="stops" aria-label="Sections"></nav>
-  <a class="bar-link" data-resume target="_blank" rel="noopener">Résumé</a>
+  <a class="bar-link" data-resume target="_blank" rel="noopener">Resume</a>
   <button class="bar-key" type="button" data-open-query aria-label="Open the command bar"><kbd>/</kbd></button>
   <button class="bar-menu" type="button" id="menu-button" aria-haspopup="dialog">Menu</button>
   <i class="bar-track"><i id="progress"></i></i>
@@ -1226,21 +1226,21 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       <p class="hero-title" id="title">Entry-level SOC Analyst</p>
       <p class="hero-pitch" id="pitch">I find what doesn’t add up in logs, accounts and data, then explain it in plain English.</p>
       <p class="hero-links">
-        <a class="btn" data-resume href="assets/Rohithraj_Baskaran_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
+        <a class="btn" data-resume href="assets/Rohithraj_Baskaran_Resume.pdf" target="_blank" rel="noopener">View resume</a>
         <a class="btn btn-line" href="#contact">Contact</a>
       </p>
     </div>
     <aside class="visitor" id="visitor" aria-labelledby="visitor-title"></aside>
     <p class="hero-note" id="title-note"></p>
-    <p class="needs-js" hidden>The rest of this page needs JavaScript. My résumé has the full story and my contact details.</p>
+    <p class="needs-js" hidden>The rest of this page needs JavaScript. My resume has the full story and my contact details.</p>
   </section>
 
   <!-- 20:00 -->
   <section class="about wrap" id="about" data-time="20:00" data-name="About" data-scene="dusk" aria-labelledby="about-title">
     <div class="about-words">
-      <p class="stamp"><time>20:00</time>Analyst on duty</p>
+      <p class="stamp"><time>20:00</time></p>
       <h2 id="about-title">About me</h2>
-      <p class="lead">The badge has the basics. Flip it for the <span class="nb">20-second</span> version.</p>
+      <p class="lead">The main facts about me. Flip the card to read a short summary.</p>
       <button class="btn btn-line" type="button" id="flip" aria-pressed="false">Flip the badge</button>
     </div>
     <div class="badge-hook">
@@ -1254,9 +1254,9 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <!-- 21:30 -->
   <section class="experience wrap" id="experience" data-time="21:30" data-name="Experience" data-scene="midnight" aria-labelledby="experience-title">
     <header class="head">
-      <p class="stamp"><time>21:30</time>Process tree</p>
+      <p class="stamp"><time>21:30</time></p>
       <h2 id="experience-title">Experience</h2>
-      <p class="lead">Analysts draw a process tree to see what started what. This is mine: each job, and the results it produced. Open any line for the full story.</p>
+      <p class="lead">My jobs, newest first. Click a job or a result to read more.</p>
     </header>
     <ol class="tree" id="tree"></ol>
   </section>
@@ -1264,9 +1264,9 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <!-- 23:00 -->
   <section class="skills wrap" id="skills" data-time="23:00" data-name="Skills" data-scene="midnight" aria-labelledby="skills-title">
     <header class="head">
-      <p class="stamp"><time>23:00</time>Coverage matrix</p>
+      <p class="stamp"><time>23:00</time></p>
       <h2 id="skills-title">Skills</h2>
-      <p class="lead">Five things a security team needs from an analyst. Pick a skill to see where I’ve used it.</p>
+      <p class="lead">My skills in five groups. Click one to see where I’ve used it.</p>
       <ul class="legend" id="legend" aria-label="What the shading means. Press one to highlight those skills."></ul>
     </header>
     <div class="coverage">
@@ -1279,9 +1279,9 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <!-- 01:00 -->
   <section class="projects wrap" id="projects" data-time="01:00" data-name="Projects" data-scene="late" aria-labelledby="projects-title">
     <header class="head">
-      <p class="stamp"><time>01:00</time>Case files</p>
+      <p class="stamp"><time>01:00</time></p>
       <h2 id="projects-title">Projects</h2>
-      <p class="lead">Three projects, written up like case files. Open one and move through it from the first clue to the lesson.</p>
+      <p class="lead">Three of my projects. Open one to see what problem it solves and how I built it.</p>
     </header>
     <div class="cases" id="cases"></div>
     <div class="also">
@@ -1298,9 +1298,9 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <!-- 05:00 -->
   <section class="blog wrap" id="blog" data-time="05:00" data-name="Blog" data-scene="predawn" aria-labelledby="blog-title">
     <header class="blog-head">
-      <p class="stamp"><time>05:00</time>Intel feed</p>
+      <p class="stamp"><time>05:00</time></p>
       <h2 id="blog-title">Blog</h2>
-      <p class="lead">Short security reports, each with its one key point up front.</p>
+      <p class="lead">Articles I write about security, in simple words.</p>
       <div class="filters" id="filters" role="group" aria-label="Filter posts by topic"></div>
       <p class="sr" id="filter-status" role="status"></p>
     </header>
@@ -1313,15 +1313,15 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   <section class="contact" id="contact" data-time="07:00" data-name="Contact" data-scene="predawn" aria-labelledby="contact-title">
     <div class="wrap contact-in">
       <div class="contact-words">
-        <p class="stamp"><time>07:00</time>Shift handover</p>
+        <p class="stamp"><time>07:00</time></p>
         <h2 id="contact-title">Contact me</h2>
-        <p class="lead">The night’s work is done, so this is the handover. Leave a ticket and I’ll pick it up.</p>
+        <p class="lead">Have a job, a project or a question? Send me a message and I’ll get back to you.</p>
         <ul class="reach" id="reach"></ul>
       </div>
       <form class="ticket" id="ticket" novalidate aria-labelledby="ticket-title"></form>
     </div>
     <div class="wrap closing">
-      <p class="closing-line">Shift complete. <span>Queue clear.</span></p>
+      <p class="closing-line">Thank you <span>for visiting.</span></p>
       <p class="closing-small" id="fineprint"></p>
     </div>
   </section>
@@ -1439,8 +1439,8 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   function showVisitor() {
     const rows = Object.entries(seen);
     visitor.innerHTML = `
-      <div class="visitor-top">${severity("Low")}<time>19:00</time></div>
-      <h2 id="visitor-title" tabindex="-1">New alert: unknown visitor</h2>
+      <div class="visitor-top"><b>Your visit</b><time>19:00</time></div>
+      <h2 id="visitor-title" tabindex="-1">Hello, visitor</h2>
       <dl class="assemble">${each(rows, ([label, value], n) => `<div style="--n:${n + 1}"><dt>${label}</dt><dd>${escape(value)}</dd></div>`)}</dl>
       <p class="visitor-privacy">Read in your browser. Nothing is stored or sent.</p>
       <div class="visitor-ask">
@@ -1450,12 +1450,12 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   }
   function closeVisitor(who) {
     visitor.innerHTML = `
-      <div class="visitor-top"><span class="severity is-closed">${icons.yes}Closed</span><time>19:01</time></div>
+      <div class="visitor-top"><span class="severity is-closed">${icons.yes}Thanks</span><time>19:01</time></div>
       <div class="visitor-done assemble">
-        <h2 id="visitor-title" tabindex="-1" style="--n:0">Verdict: ${escape(who.label.toLowerCase())}</h2>
+        <h2 id="visitor-title" tabindex="-1" style="--n:0">${escape(who.label)}</h2>
         <p style="--n:1">${escape(who.verdict)}</p>
         <ul style="--n:2">${each(who.next, (item) => `<li>${goLink(item)}</li>`)}</ul>
-        <p class="again" style="--n:3"><button class="text-btn" type="button" data-reopen>That’s not me</button></p>
+        <p class="again" style="--n:3"><button class="text-btn" type="button" data-reopen>Go back</button></p>
       </div>`;
   }
   visitor.addEventListener("click", (event) => {
@@ -1482,14 +1482,14 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       <div><dt>Studied</dt><dd>${plain(site.education)}</dd></div>
     </dl>`;
   $("#badge-back").innerHTML = `
-    <h3>The <span class="nb">20-second</span> summary</h3>
+    <h3>About me in short</h3>
     ${each(site.summary, (text) => `<p>${rich(text)}</p>`)}
-    <p class="back-end"><a href="${escape(site.resume)}" target="_blank" rel="noopener">View résumé</a></p>`;
+    <p class="back-end"><a href="${escape(site.resume)}" target="_blank" rel="noopener">View resume</a></p>`;
   function flip(toBack = !badge.classList.contains("is-flipped")) {
     badge.classList.toggle("is-flipped", toBack);
     $("#badge-front").inert = toBack;
     $("#badge-back").inert = !toBack;
-    flipButton.textContent = toBack ? "Flip it back" : "Read the 20-second summary";
+    flipButton.textContent = toBack ? "Flip it back" : "Read a short summary";
   }
   flipButton.addEventListener("click", () => flip());
   badge.addEventListener("click", (event) => {
@@ -1498,7 +1498,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   flip(false);
 
   /* ---------- 21:30 The process tree ---------- */
-  const factRows = [["context", "Context"], ["action", "Action"], ["outcome", "Outcome"], ["tools", "Tools"]];
+  const factRows = [["context", "Situation"], ["action", "What I did"], ["outcome", "Result"], ["tools", "Tools"]];
   $("#tree").innerHTML = each(site.experience, (job, i) => `
     <li class="role${i ? "" : " is-open"}" id="role-${job.id}">
       <div class="role-head">
@@ -1545,7 +1545,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   });
   const linkWords = {
     role: (id) => `See it in my ${site.experience.find((job) => job.id === id).company} role`,
-    case: (id) => `See the case: ${site.projects.find((project) => project.id === id).name}`,
+    case: (id) => `See the project: ${site.projects.find((project) => project.id === id).name}`,
     post: () => "Read the post",
   };
   function showProof(button) {
@@ -1595,28 +1595,28 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
 
   /* ---------- 01:00 The case files ---------- */
   const stages = [
-    ["signal", "Signal", "What got my attention"],
-    ["hypothesis", "Hypothesis", "What I thought would work"],
-    ["evidence", "Evidence", "What I tried, and what came back"],
-    ["decision", "Decision", "What I settled on"],
-    ["lesson", "Lesson learned", "What I’d tell the next person"],
+    ["signal", "Problem", "What needed fixing"],
+    ["hypothesis", "Idea", "What I thought would work"],
+    ["evidence", "Testing", "What I tried and what happened"],
+    ["decision", "Decision", "What I chose to do"],
+    ["lesson", "What I learned", "What I’ll remember next time"],
   ];
   const lastStage = stages.length - 1;
   $("#cases").innerHTML = each(site.projects, (project) => `
     <article class="case" id="case-${project.id}">
       <div class="case-top">
-        <p class="case-id">${escape(project.case)}<span>${escape(project.date)}</span></p>
+        <p class="case-id">${escape(project.date)}</p>
         <div class="case-main">
           <h3>${heading(project.name)}</h3>
           <p class="case-q">${plain(project.question)}</p>
-          <button class="btn btn-line" type="button" aria-expanded="false" aria-controls="file-${project.id}" data-case-toggle>Open the case</button>
+          <button class="btn btn-line" type="button" aria-expanded="false" aria-controls="file-${project.id}" data-case-toggle>See how I built it</button>
         </div>
-        <dl><dt>Outcome</dt><dd>${plain(project.outcome)}</dd><dt>Tools</dt><dd>${plain(project.tools)}</dd></dl>
+        <dl><dt>Result</dt><dd>${plain(project.outcome)}</dd><dt>Tools</dt><dd>${plain(project.tools)}</dd></dl>
       </div>
       <div class="fold" id="file-${project.id}"><div>
         <div class="file">
           <div class="scrub">
-            <div class="scrub-line"><i class="scrub-fill"></i><input type="range" min="0" max="${lastStage}" step="0.01" value="0" aria-label="Move through the case"></div>
+            <div class="scrub-line"><i class="scrub-fill"></i><input type="range" min="0" max="${lastStage}" step="0.01" value="0" aria-label="Move through the project steps"></div>
             <ol>${each(stages, ([, name], n) => `<li style="--n:${n}"><button type="button" tabindex="-1" data-stage="${n}">${name}</button></li>`)}</ol>
           </div>
           <div class="stage">
@@ -1659,7 +1659,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       $$("[data-stage]", box).forEach((b, i) => (i === n ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current")));
       if (!n && document.activeElement === back) next.focus();
       back.disabled = !n;
-      next.textContent = n === lastStage ? "Close the case" : "Next";
+      next.textContent = n === lastStage ? "Close" : "Next";
     };
     const glide = (to) => {
       cancelAnimationFrame(frame);
@@ -1675,7 +1675,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     };
     const open = (state) => {
       unfold(box, state);
-      toggle.textContent = box.classList.contains("is-open") ? "Close the case" : "Open the case";
+      toggle.textContent = box.classList.contains("is-open") ? "Close" : "See how I built it";
     };
     box.openCase = open;
 
@@ -1725,11 +1725,11 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
 
   function stormIntro() {
     drawStorm(`
-      <p class="stamp"><time>03:00</time>Alert storm</p>
+      <p class="stamp"><time>03:00</time></p>
       <h2 id="storm-title">Alert game</h2>
-      <p class="lead">Six alerts, sixty seconds. For each one, decide whether it’s dangerous. Escalate means wake someone up. Close means nobody needs to know. Everything you need is in the alert.</p>
+      <p class="lead">Six alerts, sixty seconds. For each one, decide if it’s dangerous. Press Escalate if someone should look at it right away. Press Close if it’s safe. Everything you need to know is in the alert.</p>
       <p class="storm-small">All six are made up.</p>`, `
-      <button class="btn" type="button" data-play="timed">Start the clock</button>
+      <button class="btn" type="button" data-play="timed">Start the game</button>
       <button class="btn btn-line" type="button" data-play="free">Play without a timer</button>
       ${skipLink("Skip to the blog")}`);
   }
@@ -1799,8 +1799,8 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     const line = $(".storm-line i", stage).style.transform;
     drawStorm(`
       <h2 id="storm-title" tabindex="-1">Paused</h2>
-      <p class="lead">${game.timed ? `You looked away, so the clock stopped. You have ${Math.ceil(game.limit - game.used)} seconds left.` : "You looked away. Your alerts are still here."}</p>`, `
-      <button class="btn" type="button" data-resume-game>Carry on</button>
+      <p class="lead">${game.timed ? `The game paused because you left this part of the page. You have ${Math.ceil(game.limit - game.used)} seconds left.` : "The game paused because you left this part of the page."}</p>`, `
+      <button class="btn" type="button" data-resume-game>Continue</button>
       ${skipLink("Leave the game")}`);
     $(".storm-line i", stage).style.transform = line;
   }
@@ -1815,22 +1815,22 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     const right = game.deck.filter((alert, n) => alert.answer === game.picks[n]).length;
     const missed = game.deck.filter((alert, n) => alert.answer === "escalate" && game.picks[n] !== "escalate").length;
     const answered = game.picks.length;
-    const headline = answered < total ? "Time’s up" : right === total ? "Clean shift" : right >= total - 2 ? "Good shift" : "Rough night";
-    const line = right === total ? "Every call was right. You’d fit in here."
-      : missed ? `${missed === 1 ? "One real threat" : `${missed} real threats`} got past you. That’s the mistake that costs the most.`
-      : "You caught every real threat, and woke someone up for nothing. That’s the safer way to be wrong.";
+    const headline = answered < total ? "Time’s up" : right === total ? "Perfect score" : right >= total - 2 ? "Good job" : "Nice try";
+    const line = right === total ? "You got every alert right."
+      : missed ? `${missed === 1 ? "You missed one real threat" : `You missed ${missed} real threats`}. In a real job, that is the most costly mistake.`
+      : "You found every real threat, but marked something safe as dangerous. That is the safer mistake.";
     drawStorm(`
       <h2 id="storm-title" tabindex="-1">${headline}</h2>
       <p class="lead">${line}</p>
       <dl class="score">
         <div><dt>Accuracy</dt><dd>${Math.round((right / total) * 100)}%</dd></div>
-        <div><dt>Right calls</dt><dd>${right} of ${total}</dd></div>
+        <div><dt>Correct answers</dt><dd>${right} of ${total}</dd></div>
         <div><dt>Time</dt><dd>${minutes(Math.round(game.used))}</dd></div>
       </dl>
       <ol class="answers">${each(game.deck, (alert, n) => {
         const pick = game.picks[n];
         const mark = !pick ? ["none", "No answer"] : pick === alert.answer ? ["yes", "Right"] : ["no", "Wrong"];
-        return `<li><p class="mark">${icons[mark[0]]}${mark[1]}</p><p><b>${escape(alert.title)}</b><span>${alert.answer === "escalate" ? "Escalate" : "Close"} was the right call.</span></p><p>${escape(alert.reason)}</p></li>`;
+        return `<li><p class="mark">${icons[mark[0]]}${mark[1]}</p><p><b>${escape(alert.title)}</b><span>${alert.answer === "escalate" ? "Escalate" : "Close"} was the right answer.</span></p><p>${escape(alert.reason)}</p></li>`;
       })}</ol>`, `
       <button class="btn" type="button" data-play="timed">Play again</button>
       <button class="btn btn-line" type="button" data-play="free">Play without a timer</button>
@@ -1870,7 +1870,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
         ? `<span>${escape(post.status)}</span>`
         : `<time datetime="${post.date}">${longDate(post.date)}</time><span>${post.minutes} min read</span>`}<span>${escape(post.topics.join(", "))}</span></p>
       <h3>${post.body.length ? `<button type="button" aria-haspopup="dialog">${escape(post.title)}</button>` : escape(post.title)}</h3>
-      <p class="takeaway"><b>Key takeaway</b>${rich(post.takeaway)}</p>
+      <p class="takeaway"><b>Main point</b>${rich(post.takeaway)}</p>
     </li>`);
   filters.addEventListener("click", (event) => {
     const button = event.target.closest("button");
@@ -1910,7 +1910,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       <div class="reader-top"><p>${longDate(post.date)}<span>${post.minutes} min read</span></p><button type="button" data-close>Close <kbd>Esc</kbd></button></div>
       <article class="reader-body">
         <h2 id="reader-title" tabindex="-1">${escape(post.title)}</h2>
-        <p class="key"><b>Key takeaway</b>${rich(post.takeaway)}</p>
+        <p class="key"><b>Main point</b>${rich(post.takeaway)}</p>
         ${each(post.body, block)}
         <p class="reader-end"><button type="button" class="btn" data-close>Back to the blog</button></p>
       </article>`;
@@ -1990,15 +1990,15 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     <li><p class="row"><a href="mailto:${escape(site.email)}">${escape(site.email)}</a><button class="text-btn" type="button" data-copy-email>Copy</button></p></li>
     <li><a href="${escape(site.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>
     <li><a href="${escape(site.github)}" target="_blank" rel="noopener">GitHub</a></li>
-    <li><a href="${escape(site.resume)}" target="_blank" rel="noopener">Résumé</a></li>`;
+    <li><a href="${escape(site.resume)}" target="_blank" rel="noopener">Resume</a></li>`;
   ticket.innerHTML = `
-    <h3 id="ticket-title">Handover ticket</h3>
+    <h3 id="ticket-title">Send me a message</h3>
     <div class="field"><label for="f-name">Your name</label><input type="text" id="f-name" name="name" autocomplete="name"></div>
     <div class="field"><label for="f-email">Your email</label><input type="email" id="f-email" name="email" autocomplete="email" inputmode="email"></div>
     <fieldset class="field" id="f-reason"><legend>What’s it about?</legend>${radios("reason", reasons, -1)}</fieldset>
     <fieldset class="field"><legend>How soon do you need a reply?</legend>${radios("priority", priorities, 0)}</fieldset>
     <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-    <button class="btn" type="submit">${site.formEndpoint ? "Send the ticket" : "Write it in my email app"}</button>
+    <button class="btn" type="submit">${site.formEndpoint ? "Send message" : "Open in my email app"}</button>
     <p class="ticket-note">${site.formEndpoint ? "This goes straight to my inbox." : "This opens your email app with everything filled in. Nothing is sent until you press send there."}</p>
     <div class="handoff" id="handoff" role="status" tabindex="-1" hidden></div>`;
 
@@ -2041,11 +2041,13 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     box.hidden = false;
     box.innerHTML = html;
     box.focus({ preventScroll: true });
-    box.scrollIntoView({ block: "nearest", behavior: calm.matches ? "auto" : "smooth" });
+    const show = () => box.scrollIntoView({ block: "center", behavior: "instant" });
+    show();
+    setTimeout(show, 150); /* opening the email app can interrupt the first try */
   }
   function letter() {
     return {
-      subject: `Handover ticket: ${valueOf("reason")}, from ${valueOf("name")}`,
+      subject: `Portfolio message: ${valueOf("reason")}, from ${valueOf("name")}`,
       body: `${valueOf("message")}\n\n${valueOf("name")}\n${valueOf("email")}\n\nAbout: ${valueOf("reason")}\nReply needed: ${valueOf("priority")}`,
     };
   }
@@ -2090,12 +2092,12 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       const who = valueOf("email");
       ticket.reset();
       tried = false;
-      note(`<b>Got it. Your ticket is in my inbox.</b><p>I’ll reply to ${escape(who)}.</p>`);
+      note(`<b>Thank you. I got your message.</b><p>I’ll reply to ${escape(who)}.</p>`);
     } catch (e) {
       note(`<b>That didn’t go through, so nothing was sent.</b><p>Try again in a minute, or copy your message and email it to ${escape(site.email)}.</p><button class="text-btn" type="button" data-copy-letter>Copy the message</button>`);
     }
     button.disabled = false;
-    button.textContent = "Send the ticket";
+    button.textContent = "Send message";
   });
   ticket.addEventListener("click", (event) => {
     const button = event.target.closest("[data-copy-letter]");
@@ -2116,21 +2118,21 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   const ask = $("#ask"), answer = $("#answer");
   const jump = (words, target) => `<p><a href="${target}" data-go="${target}">${words}</a></p>`;
   const sayHelp = () => `
-    <p>whoami, who I am in two lines</p><p>show skills, what I can do</p><p>show projects, the three case files</p>
-    <p>open resume, the PDF in a new tab</p><p>contact, jump to the form</p><p>There’s one more. It starts with sudo.</p>`;
+    <p>whoami, who I am in two lines</p><p>show skills, what I can do</p><p>show projects, my three main projects</p>
+    <p>open resume, the PDF in a new tab</p><p>contact, jump to the form</p><p>There is one hidden command. It starts with sudo.</p>`;
   const commands = {
     help: sayHelp,
     whoami: () => `<p>${escape(fullName)}. ${plain(site.title)}, ${plain(site.location)}.</p><p>${plain(site.pitch)}</p>${jump("Go to About", "#about")}`,
     "show skills": () => `${each(site.skills, (area) => `<p>${escape(area.column)}: ${escape(area.items.filter((item) => item.level !== "learning").map((item) => item.name).join(", "))}</p>`)}${jump("Go to Skills", "#skills")}`,
-    "show projects": () => each(site.projects, (project) => `<p>${escape(project.case)} <a href="#case-${project.id}" data-go="case:${project.id}">${escape(project.name)}</a></p>`),
+    "show projects": () => each(site.projects, (project) => `<p><a href="#case-${project.id}" data-go="case:${project.id}">${escape(project.name)}</a></p>`),
     "open resume": () => { window.open(site.resume, "_blank", "noopener"); return "<p>Opened in a new tab.</p>"; },
     contact: () => { hide(query, () => { go("#contact"); setTimeout(() => $("#f-name").focus({ preventScroll: true }), calm.matches ? 0 : 700); }); return ""; },
     "sudo hire": () => {
       const job = $('input[name="reason"][value="A job"]', ticket);
       job.checked = true;
-      return `<p>Permission granted. Excellent judgement.</p><p>I’ve started the paperwork and ticked “A job” for you.</p>${jump("Go and sign it", "#contact")}`;
+      return `<p>Great choice. Permission granted.</p><p>I’ve picked “A job” in the contact form for you.</p>${jump("Go to the form", "#contact")}`;
     },
-    sudo: () => "<p>You have my attention. sudo what? (Hint: it’s what recruiters do.)</p>",
+    sudo: () => "<p>Almost. Try: sudo hire rohithraj</p>",
     clear: () => { answer.innerHTML = ""; return null; },
   };
   const also = [
@@ -2142,7 +2144,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
     if (!typed) return;
     const lower = typed.toLowerCase();
     const known = Object.hasOwn(commands, lower) ? lower : (also.find(([test]) => test.test(lower)) || [])[1];
-    const result = known ? commands[known]() : `<p>No results for “${escape(typed)}”. Type help to see what works.</p>`;
+    const result = known ? commands[known]() : `<p>I don’t know “${escape(typed)}”. Type help to see the commands.</p>`;
     if (result === null) return;
     answer.insertAdjacentHTML("beforeend", `<div><p class="typed">/ ${escape(typed)}</p>${result}</div>`);
     answer.scrollTop = answer.scrollHeight;
@@ -2171,7 +2173,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
   menu.innerHTML = `
     <div class="menu-top"><b>${escape(fullName)}</b><button type="button" data-close>Close</button></div>
     <ul>${each(marks, (mark) => `<li><a href="#${mark.id}" data-go="#${mark.id}"><time>${mark.time}</time><span>${mark.name}</span></a></li>`)}
-      <li><a href="${escape(site.resume)}" target="_blank" rel="noopener"><time>PDF</time>Résumé</a></li></ul>`;
+      <li><a href="${escape(site.resume)}" target="_blank" rel="noopener"><time>PDF</time>Resume</a></li></ul>`;
   $("#menu-button").addEventListener("click", () => { show(menu); });
 
   const stops = $$("#stops a"), menuLinks = $$("#menu a[data-go]");

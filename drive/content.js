@@ -248,7 +248,7 @@ export const ZONES = [
         <a href="https://www.linkedin.com/in/rohithraj-baskaran-89029820b/" target="_blank" rel="noopener"><span>LinkedIn</span><b>rohithraj-baskaran</b></a>
         <a href="https://github.com/rohithrajbaskaran" target="_blank" rel="noopener"><span>GitHub</span><b>rohithrajbaskaran</b></a>
       </div>
-      ${links([["Email me", "../index.html#contact", true], ["Download résumé", "../assets/Rohithraj_Baskaran_Resume.pdf"]])}
+      ${links([["Email me", "../index.html#contact", true], ["Download resume", "../assets/Rohithraj_Baskaran_Resume.pdf"]])}
     `,
   },
 ];
