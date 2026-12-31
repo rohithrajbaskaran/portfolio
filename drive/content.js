@@ -17,11 +17,11 @@ export const ZONES = [
     html: `
       <p class="p-kicker">About</p>
       <h2>Engineer by training.<br><span class="dim">Risk-minded by choice.</span></h2>
-      <p class="p-lead">I'm a computer science graduate in Toronto with CompTIA Security+, looking for a SOC analyst role.</p>
+      <p class="p-lead">I'm a computer science graduate in Toronto working in technical support and studying for CompTIA Security+. I'm looking for a SOC analyst role.</p>
       <p>My work so far has been in consulting, data, and software. Lately I've been aiming that at security: analyzing logs, automating IT controls testing, and writing about what I find.</p>
       <div class="p-grid">
         <div class="p-card"><b>B.Sc. Computer Science</b><span>Toronto Metropolitan University · 2023–2025</span></div>
-        <div class="p-card"><b>CompTIA Security+</b><span>2026</span></div>
+        <div class="p-card"><b>CompTIA Security+ (in progress)</b><span>Exam January 2027</span></div>
         <div class="p-card"><b>AWS Certified Cloud Practitioner</b><span>2025</span></div>
       </div>
       <h3>How I work</h3>

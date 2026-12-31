@@ -6,7 +6,7 @@
 
 <!-- Browser tab title and link-sharing text. If the site moves, change the address in the lines that start with https://rohithrajbaskaran.github.io -->
 <title>Rohithraj Baskaran | SOC analyst portfolio</title>
-<meta name="description" content="Rohithraj Baskaran is an entry-level SOC analyst in Toronto with CompTIA Security+. See my projects, experience, skills and blog.">
+<meta name="description" content="Rohithraj Baskaran is an entry-level SOC analyst in Toronto, working in technical support and studying for CompTIA Security+. See my projects, experience, skills and blog.">
 <meta name="author" content="Rohithraj Baskaran">
 <link rel="canonical" href="https://rohithrajbaskaran.github.io/portfolio/">
 <meta property="og:type" content="website">
@@ -45,12 +45,12 @@ window.SITE = {
   focus: ["Log analysis", "Identity and access", "IT controls"],
   education: "B.Sc. Computer Science, Toronto Metropolitan University, 2025",
   certifications: [
-    ["CompTIA Security+", "2026"],
     ["AWS Certified Cloud Practitioner", "2025"],
   ],
+  inProgress: "CompTIA Security+, exam January 2027",
   summary: [
     "I studied computer science, then interned in software, consulting and data. Now I work in technical support, sorting and solving incidents every day. The jobs were different, but the useful part was always the same: notice what doesn’t match, find out why, and write it up so people can act on it.",
-    "Security is that, full time. I passed Security+ in 2026, and I’m looking for a Tier 1 SOC role, which means checking security alerts first.",
+    "Security is that, full time. I’m studying for Security+, with the exam in January 2027, and I’m looking for a Tier 1 SOC role, which means checking security alerts first.",
   ],
   email: "rohithrajbaskaran6@gmail.com",
   linkedin: "https://www.linkedin.com/in/rohithraj-baskaran-89029820b/",
@@ -1491,6 +1491,7 @@ dialog.is-in::backdrop { background: rgba(5, 7, 13, .72); }
       <div><dt>Based in</dt><dd>${plain(site.location)}</dd></div>
       <div><dt>Working</dt><dd>${plain(site.workPreference)}</dd></div>
       <div><dt>Certified</dt><dd>${each(site.certifications, ([name, year]) => `<span>${plain(name)}, ${plain(year)}</span>`)}</dd></div>
+      ${site.inProgress ? `<div><dt>In progress</dt><dd>${plain(site.inProgress)}</dd></div>` : ""}
       <div><dt>Focus</dt><dd>${plain(site.focus.map((f, i) => (i ? f.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase()) : f)).join(", "))}</dd></div>
       <div><dt>Studied</dt><dd>${plain(site.education)}</dd></div>
     </dl>`;
