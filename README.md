@@ -29,22 +29,16 @@ Search for `[PLACEHOLDER` to find what still needs filling in.
 
 ```
 index.html    The whole site: content, styles, fonts and code
-assets/       Resume, link-preview image, icon for the games
+assets/       Resume and link-preview image
 blog/         Forwards old blog links to the new page
-drive/        Earlier 3D driving version of the portfolio
-quest/        Earlier platform-game version
 ```
 
 ## Run it locally
 
-Double-click `index.html`. The two games need a local server instead:
-
-```bash
-python3 -m http.server 8000
-```
+Double-click `index.html`.
 
 ## Privacy
 
-`index.html` sets no cookies, has no trackers and loads nothing from other sites. (The two older games load fonts and a 3D library from public CDNs.) The visitor alert is read in the browser and never stored or sent. All sample logs and alerts are simulated and use reserved documentation addresses.
+`index.html` sets no cookies, has no trackers and loads nothing from other sites. The visitor alert is read in the browser and never stored or sent. All sample logs and alerts are simulated and use reserved documentation addresses.
 
 Fonts: Schibsted Grotesk and Martian Mono, both under the SIL Open Font License.
